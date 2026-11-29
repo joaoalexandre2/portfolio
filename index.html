@@ -92,16 +92,16 @@
                     <li><a href="#contact" class="hover:text-yellow-300 transition duration-200">Contato</a></li>
                 </ul>
                 <!-- Botão Hamburguer -->
-                <button id="hamburger-btn" class="hamburger-btn sm:hidden p-2 rounded-full hover:bg-blue-700">
+                <button type="button" aria-label="Abrir menu" id="hamburger-btn" class="hamburger-btn sm:hidden p-2 rounded-full hover:bg-blue-700">
                     <i data-lucide="menu" class="w-6 h-6"></i>
                 </button>
-                <button id="theme-toggle" class="p-2 rounded-full hover:bg-blue-700">
+                <button type="button" aria-label="Alternar tema claro e escuro" id="theme-toggle" class="p-2 rounded-full hover:bg-blue-700">
                     <i data-lucide="moon" class="w-5 h-5"></i>
                 </button>
             </nav>
             <!-- Menu Mobile -->
             <div id="mobile-menu" class="mobile-menu">
-                <button id="close-menu" class="close-btn p-2 rounded-full hover:bg-gray-200">
+                <button type="button" aria-label="Fechar menu" id="close-menu" class="close-btn p-2 rounded-full hover:bg-gray-200">
                     <i data-lucide="x" class="w-6 h-6"></i>
                 </button>
                 <ul class="flex flex-col">
@@ -118,7 +118,7 @@
     <!-- Sobre -->
     <section id="about" class="py-16 bg-gray-50" data-aos="fade-up">
         <div class="container mx-auto px-4 sm:px-6">
-            <h2 class="text-3xl md:text-4xl font-bold mb-6 text-center" id="typing-title"></h2>
+            <h2 class="text-3xl md:text-4xl font-bold mb-6 text-center" id="typing-title">&nbsp;</h2>
             <p class="text-lg text-center max-w-2xl mx-auto" id="typing-text"></p>
         </div>
     </section>
@@ -129,7 +129,7 @@
             <h2 class="text-3xl md:text-4xl font-bold mb-6 text-center">Experiência Profissional</h2>
             <div class="space-y-4">
                 <div class="accordion-item">
-                    <button class="w-full text-left bg-gray-100 p-4 sm:p-5 rounded-lg shadow-lg hover:bg-blue-50 transition duration-300 flex justify-between items-center">
+                    <button type="button" class="w-full text-left bg-gray-100 p-4 sm:p-5 rounded-lg shadow-lg hover:bg-blue-50 transition duration-300 flex justify-between items-center">
                         <span class="text-base sm:text-lg font-semibold">Tectron - Programador</span>
                         <i data-lucide="chevron-down" class="w-6 h-6 transform transition-transform duration-300 accordion-icon"></i>
                     </button>
@@ -146,7 +146,7 @@ Atuei na modelagem e desenvolvimento de fluxos de processos utilizando a platafo
                     </div>
                 </div>
                 <div class="accordion-item">
-                    <button class="w-full text-left bg-gray-100 p-4 sm:p-5 rounded-lg shadow-lg hover:bg-blue-50 transition duration-300 flex justify-between items-center">
+                    <button type="button" class="w-full text-left bg-gray-100 p-4 sm:p-5 rounded-lg shadow-lg hover:bg-blue-50 transition duration-300 flex justify-between items-center">
                         <span class="text-base sm:text-lg font-semibold">Agência Tângelo - Desenvolvedor Web Front-End</span>
                         <i data-lucide="chevron-down" class="w-6 h-6 transform transition-transform duration-300 accordion-icon"></i>
                     </button>
@@ -175,7 +175,7 @@ Atuei na modelagem e desenvolvimento de fluxos de processos utilizando a platafo
                     </div>
                 </div>
                 <div class="accordion-item">
-                    <button class="w-full text-left bg-gray-100 p-4 sm:p-5 rounded-lg shadow-lg hover:bg-blue-50 transition duration-300 flex justify-between items-center">
+                    <button type="button" class="w-full text-left bg-gray-100 p-4 sm:p-5 rounded-lg shadow-lg hover:bg-blue-50 transition duration-300 flex justify-between items-center">
                         <span class="text-base sm:text-lg font-semibold">Centro Universitário FAG - Analista de Suporte Técnico</span>
                         <i data-lucide="chevron-down" class="w-6 h-6 transform transition-transform duration-300 accordion-icon"></i>
                     </button>
@@ -189,7 +189,7 @@ Atuei na modelagem e desenvolvimento de fluxos de processos utilizando a platafo
                     </div>
                 </div>
                 <div class="accordion-item">
-                    <button class="w-full text-left bg-gray-100 p-4 sm:p-5 rounded-lg shadow-lg hover:bg-blue-50 transition duration-300 flex justify-between items-center">
+                    <button type="button" class="w-full text-left bg-gray-100 p-4 sm:p-5 rounded-lg shadow-lg hover:bg-blue-50 transition duration-300 flex justify-between items-center">
                         <span class="text-base sm:text-lg font-semibold">Prime Agro Produtos Agrícolas Ltda - Analista de TI</span>
                         <i data-lucide="chevron-down" class="w-6 h-6 transform transition-transform duration-300 accordion-icon"></i>
                     </button>
@@ -264,10 +264,10 @@ Atuei na modelagem e desenvolvimento de fluxos de processos utilizando a platafo
                         <p class="text-center mt-2 font-semibold">PHP</p>
                     </div>
                 </div>
-                <button id="prev-btn" class="absolute left-0 top-1/2 transform -translate-y-1/2 p-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 disabled:opacity-50" disabled>
+                <button type="button" aria-label="Anterior" id="prev-btn" class="absolute left-0 top-1/2 transform -translate-y-1/2 p-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 disabled:opacity-50" disabled>
                     <i data-lucide="chevron-left" class="w-5 h-5"></i>
                 </button>
-                <button id="next-btn" class="absolute right-0 top-1/2 transform -translate-y-1/2 p-2 bg-blue-600 text-white rounded-full hover:bg-blue-700">
+                <button type="button" aria-label="Próximo" id="next-btn" class="absolute right-0 top-1/2 transform -translate-y-1/2 p-2 bg-blue-600 text-white rounded-full hover:bg-blue-700">
                     <i data-lucide="chevron-right" class="w-5 h-5"></i>
                 </button>
             </div>
@@ -314,7 +314,7 @@ Atuei na modelagem e desenvolvimento de fluxos de processos utilizando a platafo
     </footer>
 
     <!-- Botão Voltar ao Topo -->
-    <button id="scroll-top" class="fixed bottom-4 right-4 p-3 bg-blue-600 text-white rounded-full shadow-lg hover:bg-blue-700 transition duration-300 hidden">
+    <button type="button" aria-label="Voltar ao topo" id="scroll-top" class="fixed bottom-4 right-4 p-3 bg-blue-600 text-white rounded-full shadow-lg hover:bg-blue-700 transition duration-300 hidden">
         <i data-lucide="arrow-up" class="w-5 h-5"></i>
     </button>
 
@@ -502,6 +502,7 @@ Atuei na modelagem e desenvolvimento de fluxos de processos utilizando a platafo
 
             // Efeito de digitação
             const typingTitle = document.getElementById('typing-title');
+            typingTitle.textContent = ''; // limpa o espaço reservado do HTML antes de digitar
             const typingText = document.getElementById('typing-text');
             const titleText = "Sobre Mim";
             const descriptionText = "Meu nome é João Alexandre Kirst Poltronieri. Sou formado em Análise e Desenvolvimento de Sistemas pela Universidade Paranaense (UNIPAR) em 2015 e possuo uma especialização lato sensu em Sistemas Móveis e Sistemas para Internet, concluída em 2022 pela mesma instituição. Com mais de uma década de experiência na área de tecnologia, destaco minha atuação em suporte e manutenção de sistemas, incluindo computadores e redes, com habilidades avançadas em resolução de problemas de hardware e software, além de configuração de equipamentos. Desde 2020, me dedico ao desenvolvimento web, utilizando PHP e JavaScript para criar soluções completas, abrangendo tanto o back-end quanto o front-end. Estou sempre buscando aprimoramento e acompanhando as tendências do mercado para oferecer o melhor em meus projetos.";
