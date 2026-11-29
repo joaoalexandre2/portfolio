@@ -1,65 +1,63 @@
-<div align="center">
+# Portfólio · João Kirst
 
-# 💼 Portfólio · João Kirst
+Página pessoal de apresentação profissional: sobre mim, experiência, tecnologias e contato. Publicada em [portfolio-seven-gold-yq4du7cbks.vercel.app](https://portfolio-seven-gold-yq4du7cbks.vercel.app).
 
-### Meu portfólio pessoal, feito em HTML puro
+## Objetivo
 
-[![Ver online](https://img.shields.io/badge/Ver_online-portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-seven-gold-yq4du7cbks.vercel.app)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+Apresentar a trajetória profissional e as tecnologias usadas em uma página única, que um recrutador ou líder técnico consiga percorrer em poucos minutos.
 
-</div>
+## Funcionalidades
 
----
+Tudo está implementado no `index.html`:
 
-## ✨ O que tem
+- **Layout responsivo:** menu lateral no celular e navegação fixa no topo.
+- **Modo escuro:** alterna o tema e guarda a escolha no `localStorage`.
+- **Texto animado** na apresentação.
+- **Seções:** sobre, experiência, habilidades e contato.
+- **Carrossel** de tecnologias.
+- **Acordeão** com a experiência profissional.
+- **Animações de rolagem** com AOS.
+- **Botão de voltar ao topo.**
 
-| | |
-|---|---|
-| 📱 **Responsivo** | Menu lateral no celular e navegação fixa no topo |
-| 🌙 **Modo escuro** | Alterna entre tema claro e escuro, e lembra a escolha |
-| ⌨️ **Efeito de digitação** | Texto animado na apresentação |
-| 🧱 **Seções** | Sobre, Experiência, Habilidades e Contato |
-| 🎠 **Carrossel** | Tecnologias em destaque |
-| 🪗 **Acordeão** | Experiência profissional |
-| 🎞️ **Animações** | Entrada suave dos blocos ao rolar a página |
-| ⬆️ **Voltar ao topo** | Botão para subir rapidamente |
+## Tecnologias
 
-## 🛠️ Tecnologias
-
-- HTML5 e JavaScript puro
-- [Tailwind CSS](https://tailwindcss.com/) via CDN
+- HTML5 e JavaScript puro, sem framework nem etapa de build
+- [Tailwind CSS](https://tailwindcss.com/) carregado por CDN
 - [AOS](https://michalsnik.github.io/aos/) para as animações de rolagem
 - [Lucide](https://lucide.dev/) para os ícones
+- Ícones de tecnologias do [Devicon](https://devicon.dev/), por CDN
 - Fonte [Inter](https://fonts.google.com/specimen/Inter)
 - Publicado na [Vercel](https://vercel.com/)
 
-## 🚀 Como rodar
+## Estrutura
 
-Não precisa instalar nada. É um único arquivo:
+```
+├── index.html   # página inteira: HTML, estilos e scripts
+└── README.md
+```
+
+## Como executar
+
+Não precisa instalar nada. Abra o `index.html` no navegador, ou use um servidor local:
 
 ```bash
 git clone https://github.com/joaoalexandre2/portfolio.git
 cd portfolio
-```
-
-Abra o `index.html` no navegador. Se preferir um servidor local:
-
-```bash
 npx serve .
 ```
 
-## 📁 Estrutura
+É preciso internet para carregar os estilos e ícones pelos CDNs.
 
-```
-├── index.html   # página inteira (HTML, estilos e scripts)
-└── README.md
-```
+## Limitações conhecidas
 
-## 📄 Contato
+- **Dependência de CDN:** Tailwind, AOS, Lucide, Devicon e a fonte são carregados de fora. Sem internet, a página perde o estilo.
+- **Sem testes automatizados e sem CI.** A verificação é manual, no navegador.
+- **Tudo em um arquivo:** HTML, CSS e JavaScript ficam juntos, o que torna a manutenção mais difícil conforme a página cresce.
+- **Conteúdo com ícone de tecnologia por imagem:** os ícones vêm de um CDN de terceiros e podem deixar de existir.
 
-Veja o [portfólio online](https://portfolio-seven-gold-yq4du7cbks.vercel.app) e o meu [GitHub](https://github.com/joaoalexandre2).
+## Contato
+
+Veja o [portfólio online](https://portfolio-seven-gold-yq4du7cbks.vercel.app), o meu [GitHub](https://github.com/joaoalexandre2) e o meu [LinkedIn](https://www.linkedin.com/in/joaokirst/).
 
 ---
 
