@@ -32,9 +32,26 @@ Tudo está implementado no `index.html`:
 ## Estrutura
 
 ```
-├── index.html   # página inteira: HTML, estilos e scripts
+├── index.html                  # página inteira: HTML, estilos e scripts
+├── scripts/verificar-recursos.mjs  # falha se houver endereços de exemplo ou locais
+├── package.json                # scripts de teste e dependência de validação
+├── .github/workflows/ci.yml    # CI: roda os testes a cada push e pull request
 └── README.md
 ```
+
+## Testes
+
+```bash
+npm ci
+npm test
+```
+
+O `npm test` faz duas verificações:
+
+- **Validação do HTML** com [html-validate](https://html-validate.org/), que checa estrutura, botões com tipo e texto acessível.
+- **Verificação de recursos**, que falha se a página apontar para `example.com`, `localhost` ou `127.0.0.1`.
+
+O mesmo roda no CI do GitHub Actions.
 
 ## Como executar
 
@@ -51,7 +68,7 @@ npx serve .
 ## Limitações conhecidas
 
 - **Dependência de CDN:** Tailwind, AOS, Lucide, Devicon e a fonte são carregados de fora. Sem internet, a página perde o estilo.
-- **Sem testes automatizados e sem CI.** A verificação é manual, no navegador.
+- **Testes cobrem só a estrutura.** O `npm test` valida o HTML e os endereços, mas não testa o comportamento no navegador (modo escuro, carrossel e animações). Essa parte ainda é verificada manualmente.
 - **Tudo em um arquivo:** HTML, CSS e JavaScript ficam juntos, o que torna a manutenção mais difícil conforme a página cresce.
 - **Conteúdo com ícone de tecnologia por imagem:** os ícones vêm de um CDN de terceiros e podem deixar de existir.
 
